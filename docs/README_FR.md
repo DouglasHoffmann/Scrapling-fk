@@ -198,16 +198,6 @@ Cet exemple affiche `10` et enregistre les citations et leurs auteurs dans `quot
   </tr>
   <tr>
     <td width="200">
-      <a href="https://nonecap.com/solutions/scrapling/?ref=scrapling" target="_blank" title="hCaptcha solver as an API.">
-        <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/Nonecap.png">
-      </a>
-    </td>
-    <td>
-    Des défis hCaptcha lors de vos exécutions de Scrapling ? <a href="https://nonecap.com/solutions/scrapling/?ref=scrapling" target="_blank">NoneCap</a> renvoie des jetons hCaptcha valides via une seule API, y compris pour les clés de site Enterprise. 1 300 crédits gratuits à l’inscription.
-    </td>
-  </tr>
-  <tr>
-    <td width="200">
       <a href="https://www.goproxies.com/" target="_blank" title="Reliable search data, without the CAPTCHA headache.">
         <img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/goproxies.png">
       </a>
@@ -228,7 +218,7 @@ Cet exemple affiche `10` et enregistre les citations et leurs auteurs dans `quot
   </tr>
 </table>
 
-<i><sub>Vous souhaitez afficher votre publicité ici ? Cliquez [ici](https://github.com/sponsors/D4Vinci/sponsorships?tier_id=586646)</sub></i>
+<i><sub>Vous souhaitez afficher votre publicité ici ? Cliquez [ici](https://github.com/sponsors/D4Vinci/sponsorships?tier_id=690180)</sub></i>
 # Sponsors
 
 <!-- sponsors -->
@@ -237,7 +227,6 @@ Cet exemple affiche `10` et enregistre les citations et leurs auteurs dans `quot
 
 <br/>
 
-<a href="https://serpapi.com/?utm_source=scrapling" target="_blank" title="Scrape Google and other search engines with SerpApi"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/SerpApi.png"></a>
 <a href="https://visit.decodo.com/Dy6W0b" target="_blank" title="Try the Most Efficient Residential Proxies for Free"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/decodo.png"></a>
 <a href="https://www.webshare.io/?referral_code=48r2m2cd5uz1" target="_blank" title="The Most Reliable Proxy with Unparalleled Performance"><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/webshare.png"></a>
 <a href="https://proxiware.com/?ref=scrapling" target="_blank" title="Collect Any Data. At Any Scale."><img src="https://raw.githubusercontent.com/D4Vinci/Scrapling/main/images/proxiware.png"></a>
@@ -246,7 +235,7 @@ Cet exemple affiche `10` et enregistre les citations et leurs auteurs dans `quot
 
 <!-- /sponsors -->
 
-<i><sub>Vous souhaitez afficher votre publicité ici ? Choisissez [l’offre Gold](https://github.com/sponsors/D4Vinci/sponsorships?tier_id=591422).</sub></i>
+<i><sub>Vous souhaitez afficher votre publicité ici ? Cliquez [ici](https://github.com/sponsors/D4Vinci) et choisissez le niveau qui vous convient !</sub></i>
 
 ---
 
